@@ -15,7 +15,7 @@ My personal website: who I am, what I can do for a team and the projects I have 
 - **Hero** with a field of dots on a canvas that moves like water and moves away from the mouse, letters that rise one by one and a line that types out what I build.
 - **What I do**: six cards for backend, frontend, databases, testing, Docker and two languages.
 - **About me** with counters in animated rings.
-- **Selected work**: Centwise, FitHelper, ApplyTrack and Kanban Board. Each card has the colours of its own project and stacks over the previous one while you scroll.
+- **Selected work**: Shiftly, Centwise, FitHelper, ApplyTrack and Kanban Board. Each card has the colours of its own project and stacks over the previous one while you scroll.
 - **Contact** form that opens your mail app with the message filled in, since the site has no server.
 - A full-screen menu that opens in a circle from the menu button.
 - An **EN/NL switch** with a sliding block and an orange wipe over the page. The choice is remembered.
